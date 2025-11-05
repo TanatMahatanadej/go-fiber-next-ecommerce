@@ -114,3 +114,6 @@
 2025-11-05 20:06:25 GMT [378]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
 2025-11-05 20:06:25 GMT [378]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
 2025-11-05 20:06:25 GMT [378]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.049 user=postgres database=ecommerce_prod host=[local]
+2025-11-05 20:06:55 GMT [387]: [1-1] user=[unknown],db=[unknown],app=[unknown],client=[local] LOG:  connection received: host=[local]
+2025-11-05 20:06:55 GMT [387]: [2-1] user=postgres,db=ecommerce_prod,app=[unknown],client=[local] LOG:  connection authorized: user=postgres database=ecommerce_prod application_name=pg_isready
+2025-11-05 20:06:55 GMT [387]: [3-1] user=postgres,db=ecommerce_prod,app=pg_isready,client=[local] LOG:  disconnection: session time: 0:00:00.054 user=postgres database=ecommerce_prod host=[local]
